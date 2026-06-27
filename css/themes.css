@@ -1,0 +1,8 @@
+[data-theme="dark"] body, body[data-theme="dark"] { background: radial-gradient(circle at 14% -8%, rgba(255, 107, 129, .18), transparent 35%), radial-gradient(circle at 94% 16%, rgba(94, 211, 198, .18), transparent 34%), #101116; }
+[data-theme="dark"] .ring-bg { stroke: rgba(255,255,255,.1); }
+[data-theme="dark"] .pill, [data-theme="dark"] .icon-btn { background: rgba(255,255,255,.08); color: var(--text); }
+[data-theme="dark"] .glass { border-color: rgba(255,255,255,.12); }
+[data-theme="dark"] .avatar { background: linear-gradient(135deg, #f7f8fc, #8d91a3 52%, #ff8fa0); color: #101116; }
+
+[data-theme="dark"] .glass::after { background: radial-gradient(180px circle at var(--px, 50%) var(--py, 0%), rgba(255,255,255,.16), transparent 44%); }
+[data-theme="dark"] button[aria-live="polite"] { background: color-mix(in srgb, var(--success), #101116 72%); color: #b8f7d8; }

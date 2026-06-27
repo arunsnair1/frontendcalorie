@@ -1,0 +1,5 @@
+@media (min-width: 390px) { .app-shell { padding-inline: 18px; } .stat, .meal, .workout, .chart, .profile-card, .macro { padding: 20px; } }
+@media (min-width: 430px) { .app-shell { padding-top: 28px; } .hero { padding: 26px; } }
+@media (min-width: 768px) { .phone-frame { max-width: 760px; } .wide { grid-template-columns: 1.06fr .94fr; align-items: start; } .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } .bottom-nav { max-width: 430px; } .fab { bottom: 46px; } }
+@media (min-width: 1024px) { .app-shell { padding-top: 40px; } .phone-frame { max-width: 980px; } .wide { grid-template-columns: 430px 1fr; } .desktop-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); } }
+@media (min-width: 1440px) { .phone-frame { max-width: 1120px; } }
